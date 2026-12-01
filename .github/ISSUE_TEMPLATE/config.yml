@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security or privacy concern
+    url: https://github.com/Turing-Council/housing/security/advisories/new
+    about: Report it privately. Don't open a public issue.
+  - name: Plan & decisions
+    url: https://github.com/Turing-Council/housing/tree/main/docs
+    about: Check the plan (docs/plan) and ADRs (docs/decisions) before opening an issue.

@@ -5,6 +5,8 @@ categories:
     labels: ['type:feature']
   - title: 'Bug Fixes & Regressions'
     labels: ['type:bug', 'type:regression']
+  - title: 'Content'
+    labels: ['type:content']
   - title: 'Maintenance & CI'
     labels: ['type:chore', 'dependencies']
 template: |
@@ -31,5 +33,5 @@ version-resolver:
   minor:
     labels: ['type:feature']
   patch:
-    labels: ['type:bug', 'type:regression', 'type:chore']
+    labels: ['type:bug', 'type:regression', 'type:chore', 'type:content']
   default: patch

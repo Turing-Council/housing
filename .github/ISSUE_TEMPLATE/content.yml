@@ -1,0 +1,27 @@
+name: Content correction
+description: A fact, price, deadline or link in the guide is wrong or out of date
+labels: ["type:content", "area:content"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks! Public issue: **no personal data, addresses or landlord messages.** Scam reports about a specific listing go to the platform that hosts it and, if money was lost, to the police (politi.dk); the guide only covers patterns.
+  - type: input
+    id: page
+    attributes:
+      label: Page or entry
+      placeholder: "https://housing.turingcouncil.com/options/dtu-housing"
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong, and what should it say?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source for the correct information (official page preferred)
+    validations:
+      required: true
